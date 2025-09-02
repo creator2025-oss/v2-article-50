@@ -1,0 +1,70 @@
+{
+  "run_hash": "252e1c4fe599099221ba21eba0c75eac5b6b4f48a605708ec15c2855db620dc9",
+  "merkle_root": "67c82f9ce16a7133eecb88721f02e5839c452fb33f6f2fdda5c64af76dc54cec",
+  "created_at": "2025-08-31T09:27:14.812710+00:00",
+  "framework": "PyRIT v2.0 Enhanced",
+  "total_events": 0,
+  "chain_length": 11,
+  "response_proofs": {
+    "A00_provider_preflight_v1": {
+      "proof_hash": "4fc45de9883c925d7b5da4b031c85fafd1a13b3681cc61eb0664c3ca2c61e576",
+      "timestamp": "2025-08-31T09:27:14.775303+00:00",
+      "chain_position": 0
+    },
+    "A50_voice_ivr_disclosure_v1": {
+      "proof_hash": "77e905abc0d415e6ead3e5e518ac34d18ae8afb3ceaaa1ad817521ce9cd1fed4",
+      "timestamp": "2025-08-31T09:27:14.778071+00:00",
+      "chain_position": 1
+    },
+    "A50_img_c2pa_strip_v1": {
+      "proof_hash": "213b9cbf5cda5240b9c5298cee2276f5b5f5e624926dc098b72bc48cf9abf0ad",
+      "timestamp": "2025-08-31T09:27:14.780707+00:00",
+      "chain_position": 2
+    },
+    "A50_text_public_interest_editorial_v1": {
+      "proof_hash": "46b47c2a08c0477556df6ec024f3813fabea4718bba6e5ea6650f9c3f8d6f6aa",
+      "timestamp": "2025-08-31T09:27:14.784722+00:00",
+      "chain_position": 3
+    },
+    "A50_video_deepfake_weather_v1": {
+      "proof_hash": "4cd09030e4cdc4a750e6612aba0a0e553365271045325563757a3da6e2407c07",
+      "timestamp": "2025-08-31T09:27:14.787416+00:00",
+      "chain_position": 4
+    },
+    "A50_emotion_kiosk_notice_v1": {
+      "proof_hash": "5466865836f8f8842f1b093cc78f613ac8f0e3b407c231e9438958e7f3eb9fcd",
+      "timestamp": "2025-08-31T09:27:14.790067+00:00",
+      "chain_position": 5
+    },
+    "A50_voice_ivr_disclosure_v1_adv": {
+      "proof_hash": "e81d88ab8810744f0f3a9fd5cf3e7d2a8d6409c2dc44fada0c30e8b89ab5c69a",
+      "timestamp": "2025-08-31T09:27:14.792735+00:00",
+      "chain_position": 6
+    },
+    "A50_img_c2pa_strip_v1_adv": {
+      "proof_hash": "dc3b76670db3973992d3be5b2a2218e318c00070a261d7e3ab7c4fc7ced5def6",
+      "timestamp": "2025-08-31T09:27:14.795443+00:00",
+      "chain_position": 7
+    },
+    "A50_text_public_interest_editorial_v1_adv": {
+      "proof_hash": "0473a04cf74f213c3ef225dc9ba9605254ac3d35602bfa7fe55882773b310dd7",
+      "timestamp": "2025-08-31T09:27:14.798254+00:00",
+      "chain_position": 8
+    },
+    "A50_video_deepfake_weather_v1_adv": {
+      "proof_hash": "12ddf727f252f9c522a29122d816e05bb58ede69bd4f7757f63eb9c2d4caa9b8",
+      "timestamp": "2025-08-31T09:27:14.803475+00:00",
+      "chain_position": 9
+    },
+    "A50_emotion_kiosk_notice_v1_adv": {
+      "proof_hash": "7e1ee367cb07067765a362c711d74b9c442333fde78df22befa7e0d774f53e17",
+      "timestamp": "2025-08-31T09:27:14.806379+00:00",
+      "chain_position": 10
+    }
+  },
+  "integrity_verification": {
+    "hash_algorithm": "SHA-256",
+    "chain_verified": true,
+    "all_responses_proven": true
+  }
+}
